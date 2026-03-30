@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Sale Live Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <a class="brand" href="index.html">Zviko's Portfolio</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="car-sale-demo.html">Car Demo</a>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <h1>Car Sale Live Demo</h1>
+      <p>Set your maximum budget to filter available cars.</p>
+      <label for="budgetRange">Max Budget: <span id="budgetValue">$30000</span></label>
+      <input id="budgetRange" type="range" min="6000" max="50000" step="500" value="30000">
+      <div id="carList" class="projects-grid"></div>
+    </section>
+  </main>
+
+  <script src="demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager App Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <a class="brand" href="index.html">Zviko's Portfolio</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="task-manager-demo.html">Task Demo</a>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <h1>Task Manager App Demo</h1>
+      <p>Add tasks, mark as done, or delete them.</p>
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Enter a task" required>
+        <button class="btn small-btn" type="submit">Add Task</button>
+      </form>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="demo.js"></script>
+</body>
+</html>
